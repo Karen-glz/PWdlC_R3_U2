@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de la persona usuaria</title>
+
+
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Quicksand:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="Estilos.css">
+</head>
+<body>
+
+    <div class="fondo"></div>
+
+    <div class="tarjeta">
+        <h1 class="titulo">Registro de la persona usuaria</h1>
+
+        <form>
+
+            <div class="caja">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" placeholder="Escribe tu nombre">
+            </div>
+
+            <div class="caja">
+                <label for="apellido">Apellido</label>
+                <input type="text" id="apellido" placeholder="Escribe tu apellido">
+            </div>
+
+            <div class="caja">
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" placeholder="ejemplo@correo.com">
+            </div>
+
+            <div class="caja">
+                <label for="clave">Contraseña</label>
+                <input type="password" id="clave" placeholder="*****">
+            </div>
+
+            <div class="caja">
+                <label for="info">Descripción personal</label>
+                <textarea id="info" placeholder="Cuéntanos algo de ti..."></textarea>
+            </div>
+
+            <div class="intereses">
+                <label>Intereses</label>
+
+                <div class="opciones">
+                    <label class="opcion">
+                        <input type="checkbox" value="Tecnología">
+                        Tecnología
+                    </label>
+
+                    <label class="opcion">
+                        <input type="checkbox" value="Arte">
+                        Arte
+                    </label>
+
+                    <label class="opcion">
+                        <input type="checkbox" value="Deporte">
+                        Deporte
+                    </label>
+                </div>
+            </div>
+
+            <button class="boton" type="submit">Registrarse</button>
+        </form>
+    </div>
+
+</body>
+</html>
